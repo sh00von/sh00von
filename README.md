@@ -12,6 +12,12 @@
   <a href="mailto:minar.svn@gmail.com">minar.svn@gmail.com</a>
 </p>
 
+<p align="center">
+  
+  [![View my CV](https://www.shareyour.cv/api/badge/shovon)](https://www.shareyour.cv/shovon)
+  
+</p>
+
 ---
 
 I'm a final-year **Water Resources Engineering** undergraduate at CUET (Bangladesh) who builds software, breaks it, and researches with it:
